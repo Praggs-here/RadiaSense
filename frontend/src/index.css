@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#080F1C;color:#F8FAFC;font-family:Inter,system-ui,sans-serif}
+.card{@apply bg-card border border-line rounded-xl p-4}
+.btn{@apply px-3 py-1.5 rounded-lg text-sm font-medium bg-cyan2 text-black hover:opacity-90 transition disabled:opacity-40}
+.btn2{@apply px-3 py-1.5 rounded-lg text-sm border border-line bg-side hover:bg-line transition disabled:opacity-40}
+.inp{@apply bg-side border border-line rounded-lg px-2 py-1.5 text-sm w-full text-white}
+th{@apply text-left p-2 text-xs text-mut font-medium} td{@apply p-2 align-top}
